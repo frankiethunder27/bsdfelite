@@ -12,6 +12,7 @@ const App = lazy(() => import("./pages/App.tsx"));
 const Content = lazy(() => import("./pages/Content.tsx"));
 const Email = lazy(() => import("./pages/Email.tsx"));
 const EmailTools = lazy(() => import("./pages/EmailTools.tsx"));
+const Landing = lazy(() => import("./pages/Landing.tsx"));
 const Social = lazy(() => import("./pages/Social.tsx"));
 const Tool = lazy(() => import("./pages/Tool.tsx"));
 
@@ -24,6 +25,7 @@ export const userRoutes: RouteObject[] = [
 	{ path: "/email", element: <Email />},
 	{ path: "/email-tools", element: <EmailTools />},
 	{ path: "/emailtools", element: <EmailTools />},
+	{ path: "/landing", element: <Landing />},
 	{ path: "/social", element: <Social />},
 	{ path: "/tool", element: <Tool />},
 
